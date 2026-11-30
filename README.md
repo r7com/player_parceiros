@@ -44,8 +44,9 @@ Exemplo com player centralizado, os estilos do container podem ser personalizado
 
 ### Desktop
 
-![image](https://github.com/r7com/barra-parceiros/assets/61875054/0a34d320-d094-4054-8d87-97b01330fc85)
+![image]([https://github.com/r7com/player_parceiros/blob/main/image-20240827-221820.png])
 
 ### Mobile
 
-![image](https://github.com/r7com/barra-parceiros/assets/61875054/0a34d320-d094-4054-8d87-97b01330fc85)
+![image]([https://github.com/r7com/player_parceiros/blob/main/image-20240827-222911.png])
+
